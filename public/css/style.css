@@ -57,8 +57,16 @@
   font-weight: 600;
 }
 
+/* Banner text sits just above the optical centre; .parallax is absolutely
+   positioned, so only the text block takes part in the flex layout. */
+.parallax-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .top {
-  padding-top: clamp(24px, 6vh, 60px);
+  padding-bottom: clamp(24px, 6vh, 60px);
 }
 
 .marginTop {
@@ -143,16 +151,16 @@ body::-webkit-scrollbar-thumb:hover {
   color: #ff0000;
 }
 
-.twitter a {
-  color: #1da1f2;
-}
-
 .github a {
   color: aliceblue;
 }
 
 .linkedin a {
   color: #0a66c2;
+}
+
+.scholar a {
+  color: #4285f4;
 }
 
 nav .brand-logo {
@@ -182,6 +190,14 @@ nav .brand-logo {
 
   font-family: Consolas, monaco, monospace;
   font-size: 22px;
+}
+
+/* Just above the mobile breakpoint the name runs into the menu; the logo
+   mark stays. */
+@media only screen and (min-width: 993px) and (max-width: 1099px) {
+  .LogoText {
+    display: none;
+  }
 }
 
 .logoImage {
@@ -317,6 +333,29 @@ body > * {
   font-size: clamp(14px, 0.9vw, 18px);
 }
 
+/* Three offset-l1 columns fill all 12 grid columns, so the footer leaned
+   right and the gaps between columns depended on text width. Spread the
+   columns by their content instead. */
+@media only screen and (min-width: 993px) {
+  .page-footer .row.wrap {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 24px;
+  }
+
+  /* Materialize's clearfix would become an extra spaced flex item */
+  .page-footer .row.wrap::after {
+    display: none;
+  }
+
+  .page-footer .row.wrap > .col {
+    flex: 0 1 auto;
+    width: auto;
+    max-width: 380px;
+    margin-left: 0;
+  }
+}
+
 @media only screen and (max-width: 992px) {
   .page-footer .row.wrap {
     padding-left: 12px;
@@ -356,33 +395,39 @@ body > * {
    does not fit, which truncated longer descriptions and pushed two-line
    titles out of the image. Let the cards size to their content and use the
    grid to keep each row even instead. */
-#projects-grid {
+#projects .projects-grid {
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
+  /* Column padding plus card margin made the gap between cards double the
+     outer edge and wider than the gap between rows. With the card margin as
+     the only spacing, edge, column and row gaps all match. */
+  padding-left: clamp(16px, 2.5vw, 40px);
+  padding-right: clamp(16px, 2.5vw, 40px);
 }
 
-#projects-grid > .col {
+#projects .projects-grid > .col {
   display: flex;
+  padding: 0;
   /* Materialize sets margin-left:auto on every .col, which is inert under
      floats but eats a partial row's free space once the row is a flex
      container. The grid uses no offset classes, so zeroing it is safe. */
   margin-left: 0;
 }
 
-#projects-grid .card.medium {
+#projects .card.medium {
   display: flex;
   flex-direction: column;
   width: 100%;
   height: auto;
 }
 
-#projects-grid .card-image {
+#projects .card-image {
   height: auto;
 }
 
 /* one consistent crop across the grid, whatever the source aspect ratio */
-#projects-grid .card-image img {
+#projects .card-image img {
   position: static;
   display: block;
   width: 100%;
@@ -391,14 +436,148 @@ body > * {
   object-fit: cover;
 }
 
-#projects-grid .card-content {
+#projects .card-content {
+  /* line the text up with the card title and the Explore button (24px) */
+  padding-left: 24px !important;
+  padding-right: 24px !important;
   flex: 1 1 auto;
   max-height: none;
   overflow: visible !important;
 }
 
-#projects-grid .card-action {
+#projects .card-action {
   position: static;
+}
+
+/* Materialize styles .card-stacked only inside .card.horizontal */
+#projects .card-stacked {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.card-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Two buttons and the date do not fit one row on a phone */
+#projects .card-action {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#projects .date {
+  white-space: nowrap;
+}
+
+.tags {
+  margin-bottom: 10px;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 6px 4px 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #eceff1;
+  color: #37474f;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Edge of the heading lines up with the cards: grid padding + card margin */
+.grid-heading {
+  font-size: clamp(22px, 14px + 1.2vw, 32px);
+  font-weight: 500;
+  margin-top: clamp(16px, 2.5vw, 40px);
+  margin-bottom: 0;
+  padding-left: calc(2 * clamp(16px, 2.5vw, 40px));
+  padding-right: calc(2 * clamp(16px, 2.5vw, 40px));
+}
+
+/* The featured project spans the grid; side by side once there is room */
+@media only screen and (min-width: 993px) {
+  #projects .card.featured {
+    flex-direction: row;
+  }
+
+  #projects .card.featured .card-image {
+    flex: 0 0 58%;
+    max-height: none;
+  }
+
+  #projects .card.featured .card-image img {
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 10px 0 0 10px !important;
+  }
+
+  #projects .card.featured .card-action {
+    border-bottom-left-radius: 0 !important;
+  }
+}
+
+#projects .card.featured .card-content p {
+  font-size: clamp(15px, 1.1vw, 18px);
+}
+
+#projects .card.featured .details {
+  margin-top: 12px;
+  color: #546e7a;
+}
+
+/* Publications, theses and teaching on the About page */
+.entry-list {
+  margin: 0 0 24px;
+  max-width: 80ch;
+  font-size: clamp(14px, 0.9vw, 18px);
+}
+
+.entry-list li {
+  margin-bottom: 18px;
+}
+
+.entry-title,
+.entry-meta,
+.entry-links {
+  display: block;
+}
+
+.entry-title {
+  font-weight: 500;
+  color: #fff;
+}
+
+a.entry-title:hover,
+a.entry-title:focus-visible {
+  text-decoration: underline;
+}
+
+.entry-meta {
+  color: #b0bec5;
+}
+
+/* Materialize's strong is only weight 500, too close to the 400 around it */
+.entry-meta strong {
+  font-weight: 700;
+  color: #fff;
+}
+
+.entry-links a {
+  margin-right: 14px;
+}
+
+/* Link targets clear the fixed 64px navbar */
+[id] {
+  scroll-margin-top: 80px;
+}
+
+.entry-footnote {
+  color: #b0bec5;
+  margin-top: 0;
+  margin-bottom: 16px;
 }
 
 /* Inline social/contact icons, sized and aligned like the Iconify spans

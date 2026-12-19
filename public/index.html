@@ -8,7 +8,7 @@
     <meta name="robots" content="index, follow" />
     <meta
       name="description"
-      content="Personal website of Manuel Lerchner — Computer Science student and developer."
+      content="Personal website of Manuel Lerchner — software engineer and computer scientist."
     />
     <link rel="canonical" href="https://manuellerchner.de/" />
     <meta name="author" content="Manuel Lerchner" />
@@ -18,7 +18,7 @@
     <meta property="og:title" content="Manuel Lerchner" />
     <meta
       property="og:description"
-      content="Personal website of Manuel Lerchner — Computer Science student and developer."
+      content="Personal website of Manuel Lerchner — software engineer and computer scientist."
     />
     <meta property="og:image" content="https://manuellerchner.de/images/og-card.png" />
     <meta property="og:image:width" content="1200" />
@@ -27,7 +27,7 @@
     <meta name="twitter:title" content="Manuel Lerchner" />
     <meta
       name="twitter:description"
-      content="Personal website of Manuel Lerchner — Computer Science student and developer."
+      content="Personal website of Manuel Lerchner — software engineer and computer scientist."
     />
     <meta name="twitter:image" content="https://manuellerchner.de/images/og-card.png" />
 
@@ -98,10 +98,9 @@
               <li id="nav-home" class="activePage">
                 <a href="/"><i class="material-icons left md-36" aria-hidden="true">home</i>Home</a>
               </li>
-              <li id="nav-contact">
-                <a href="mailto:dev@manuellerchner.de"
-                  ><i class="material-icons left md-36" aria-hidden="true">mail_outline</i
-                  >Contact</a
+              <li>
+                <a href="/academic.html"
+                  ><i class="material-icons left md-36" aria-hidden="true">school</i>Academic</a
                 >
               </li>
               <li id="nav-cv">
@@ -130,8 +129,8 @@
           <a href="/"><i class="material-icons left md-36" aria-hidden="true">home</i>Home</a>
         </li>
         <li>
-          <a href="mailto:dev@manuellerchner.de"
-            ><i class="material-icons left md-36" aria-hidden="true">mail_outline</i>Contact</a
+          <a href="/academic.html"
+            ><i class="material-icons left md-36" aria-hidden="true">school</i>Academic</a
           >
         </li>
         <li>
@@ -154,7 +153,7 @@
           <div class="container">
             <h1 class="header center white-text text-lighten-2 bold">Manuel Lerchner</h1>
             <p class="subtext center white-text text-lighten-2">
-              Computer Science Student, Developer.
+              Software Engineer · M.Sc. Computer Science, TUM
             </p>
           </div>
         </div>
@@ -179,7 +178,12 @@
       </div>
 
       <!-- Project cards -->
-      <div class="row wrap" id="projects-grid"></div>
+      <div id="projects">
+        <div class="row wrap projects-grid" id="featured-project"></div>
+        <div class="row wrap projects-grid" id="projects-grid"></div>
+        <h2 class="wrap grid-heading white-text" id="earlier-heading" hidden>Earlier projects</h2>
+        <div class="row wrap projects-grid" id="earlier-grid"></div>
+      </div>
     </main>
 
     <!-- Footer -->
@@ -188,8 +192,8 @@
         <div class="col s12 m4 l3 offset-l1">
           <h2 class="orange-text descriptionText">About</h2>
           <p class="grey-text text-lighten-4">
-            This is my personal website and a place for me to share some of the projects I am
-            working on.
+            Software engineer in Munich, interested in programming languages, formal methods and
+            computational biology.
           </p>
         </div>
         <div class="col s12 m4 l3 offset-l1">
@@ -218,17 +222,6 @@
                 Youtube</a
               >
             </li>
-            <li class="twitter">
-              <a href="https://twitter.com/ManuelLerchner"
-                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path
-                    fill="currentColor"
-                    d="M23.643 4.937c-.835.37-1.732.62-2.675.733a4.67 4.67 0 0 0 2.048-2.578a9.3 9.3 0 0 1-2.958 1.13a4.66 4.66 0 0 0-7.938 4.25a13.23 13.23 0 0 1-9.602-4.868c-.4.69-.63 1.49-.63 2.342A4.66 4.66 0 0 0 3.96 9.824a4.65 4.65 0 0 1-2.11-.583v.06a4.66 4.66 0 0 0 3.737 4.568a4.7 4.7 0 0 1-2.104.08a4.66 4.66 0 0 0 4.352 3.234a9.35 9.35 0 0 1-5.786 1.995a10 10 0 0 1-1.112-.065a13.2 13.2 0 0 0 7.14 2.093c8.57 0 13.255-7.098 13.255-13.254q0-.301-.014-.602a9.5 9.5 0 0 0 2.323-2.41z"
-                  />
-                </svg>
-                Twitter</a
-              >
-            </li>
             <li class="linkedin">
               <a href="https://www.linkedin.com/in/manuel-lerchner"
                 ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -253,6 +246,17 @@
                   />
                 </svg>
                 Github</a
+              >
+            </li>
+            <li class="scholar">
+              <a href="https://scholar.google.com/citations?user=XQcQ2C0AAAAJ"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"
+                  />
+                </svg>
+                Google Scholar</a
               >
             </li>
           </ul>
