@@ -97,8 +97,7 @@
     "date": "17. Nov 2023",
     "width": 1600,
     "height": 900,
-    "tags": ["Hackathon"],
-    "selected": true
+    "tags": ["Hackathon"]
   },
   {
     "title": "Molecular Dynamics Simulation",
@@ -110,8 +109,7 @@
     "date": "30. Jan 2024",
     "width": 2000,
     "height": 1125,
-    "tags": ["Course project"],
-    "selected": true
+    "tags": ["Course project"]
   },
   {
     "title": "Personpedia",
@@ -131,8 +129,7 @@
     "date": "23. Mar 2024",
     "width": 2000,
     "height": 1125,
-    "tags": ["Web app"],
-    "selected": true
+    "tags": ["Web app"]
   },
   {
     "title": "Fuzzy Tuning for AutoPas",
@@ -144,8 +141,7 @@
     "date": "13. Apr 2024",
     "width": 2000,
     "height": 1125,
-    "tags": ["Thesis"],
-    "selected": true
+    "tags": ["Thesis"]
   },
   {
     "title": "Compiler Playground",
@@ -155,8 +151,7 @@
     "date": "02. Mar 2025",
     "width": 2000,
     "height": 1125,
-    "tags": ["Web app"],
-    "selected": true
+    "tags": ["Web app"]
   },
   {
     "title": "Cell Collectives",
@@ -167,7 +162,6 @@
     "width": 2000,
     "height": 1125,
     "tags": ["Research", "Paper"],
-    "selected": true,
     "repository": "https://doi.org/10.1016/j.cpc.2026.110412",
     "repositoryText": "Computer Physics Communications"
   },
@@ -181,8 +175,7 @@
     "date": "18. Jul 2026",
     "width": 2000,
     "height": 1152,
-    "tags": ["Course project"],
-    "selected": true
+    "tags": ["Course project"]
   },
   {
     "title": "Voblint",
@@ -195,7 +188,6 @@
     "width": 2124,
     "height": 1184,
     "tags": ["Thesis", "Paper"],
-    "selected": true,
     "featured": true,
     "secondaryLink": {
       "text": "Playground",
