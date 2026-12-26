@@ -148,6 +148,17 @@
     "selected": true
   },
   {
+    "title": "Compiler Playground",
+    "description": "Step through a program optimizer and three virtual machines in the browser. Watch abstract states, stack frames, closures and Prolog's backtracking change with every instruction",
+    "image": "/images/compiler-playground.webp",
+    "link": "https://compilers.manuellerchner.de",
+    "date": "02. Mar 2025",
+    "width": 2000,
+    "height": 1125,
+    "tags": ["Web app"],
+    "selected": true
+  },
+  {
     "title": "Cell Collectives",
     "description": "A simulation platform for growing bacterial colonies, developed as my interdisciplinary project at TUM and published in",
     "image": "/images/bacteria.webp",
