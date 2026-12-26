@@ -5,8 +5,8 @@
     "image": "/images/lambdaCalculusThumbnail.webp",
     "link": "https://lambdacalculus.manuellerchner.de",
     "date": "30. Jul 2021",
-    "width": 1200,
-    "height": 647,
+    "width": 2000,
+    "height": 1078,
     "tags": ["Side project"]
   },
   {
@@ -15,8 +15,8 @@
     "image": "/images/pathFinderThumbnail.webp",
     "link": "https://pathfinder.manuellerchner.de",
     "date": "23. Aug 2021",
-    "width": 1200,
-    "height": 602,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Web app"]
   },
   {
@@ -25,8 +25,8 @@
     "image": "/images/Monopoly.webp",
     "link": "https://monopoly.manuellerchner.de",
     "date": "03. Oct 2021",
-    "width": 1200,
-    "height": 597,
+    "width": 2000,
+    "height": 994,
     "tags": ["Web app"]
   },
   {
@@ -35,8 +35,8 @@
     "image": "/images/TaskPlanner1.webp",
     "link": "https://taskplanner.manuellerchner.de",
     "date": "09. Mar 2022",
-    "width": 1200,
-    "height": 594,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Web app"]
   },
   {
@@ -45,8 +45,8 @@
     "image": "/images/MockTrading.webp",
     "link": "https://mocktrading.manuellerchner.de",
     "date": "20. Mar 2022",
-    "width": 1200,
-    "height": 590,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Web app"]
   },
   {
@@ -55,8 +55,8 @@
     "image": "/images/ExpenseTracker.webp",
     "link": "https://expensetracker.manuellerchner.de",
     "date": "03. Apr 2022",
-    "width": 1200,
-    "height": 573,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Web app"]
   },
   {
@@ -65,8 +65,8 @@
     "image": "/images/MinecraftBot.webp",
     "link": "https://minecraft-bot.manuellerchner.de",
     "date": "16. Apr 2022",
-    "width": 1185,
-    "height": 547,
+    "width": 1342,
+    "height": 755,
     "tags": ["Side project"]
   },
   {
@@ -75,8 +75,8 @@
     "image": "/images/RestaurantApp.webp",
     "link": "https://restaurantapp.manuellerchner.de",
     "date": "22. Jul 2022",
-    "width": 1200,
-    "height": 673,
+    "width": 1665,
+    "height": 933,
     "tags": ["Course project"]
   },
   {
@@ -85,8 +85,8 @@
     "image": "/images/tile-planner.webp",
     "link": "https://tile-planner.manuellerchner.de",
     "date": "11. Apr 2023",
-    "width": 1200,
-    "height": 609,
+    "width": 1120,
+    "height": 630,
     "tags": ["Web app"]
   },
   {
@@ -95,8 +95,8 @@
     "image": "/images/freshfinder.webp",
     "link": "https://devpost.com/software/freshfinder",
     "date": "17. Nov 2023",
-    "width": 836,
-    "height": 523,
+    "width": 1600,
+    "height": 900,
     "tags": ["Hackathon"],
     "selected": true
   },
@@ -108,8 +108,8 @@
     "repository": "https://github.com/ManuelLerchner/MolSim-WS23-24",
     "repositoryText": "GitHub repository",
     "date": "30. Jan 2024",
-    "width": 1200,
-    "height": 739,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Course project"],
     "selected": true
   },
@@ -119,8 +119,8 @@
     "image": "/images/personpedia.webp",
     "link": "https://thepersonpedia.com",
     "date": "24. Feb 2024",
-    "width": 1200,
-    "height": 608,
+    "width": 1847,
+    "height": 935,
     "tags": ["Web app"]
   },
   {
@@ -129,8 +129,8 @@
     "image": "/images/algorithm-explorer.webp",
     "link": "https://algoexplorer.manuellerchner.de",
     "date": "23. Mar 2024",
-    "width": 1200,
-    "height": 608,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Web app"],
     "selected": true
   },
@@ -142,8 +142,8 @@
     "repository": "https://github.com/ManuelLerchner/AutoPas-FuzzyTuning-Bachelor-Thesis",
     "repositoryText": "GitHub repository",
     "date": "13. Apr 2024",
-    "width": 1200,
-    "height": 831,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Thesis"],
     "selected": true
   },
@@ -153,8 +153,8 @@
     "image": "/images/bacteria.webp",
     "link": "https://home.cit.tum.de/~ler/bacteria/",
     "date": "30. Oct 2025",
-    "width": 1200,
-    "height": 608,
+    "width": 2000,
+    "height": 1125,
     "tags": ["Research", "Paper"],
     "selected": true,
     "repository": "https://doi.org/10.1016/j.cpc.2026.110412",
@@ -168,8 +168,8 @@
     "repository": "https://github.com/AET-DevOps26/team-panic-at-the-console",
     "repositoryText": "TUM DevOps Project 2026",
     "date": "18. Jul 2026",
-    "width": 1200,
-    "height": 691,
+    "width": 2000,
+    "height": 1152,
     "tags": ["Course project"],
     "selected": true
   },
@@ -181,8 +181,8 @@
     "repository": "https://github.com/ManuelLerchner/Voblint-Verification-Master-Thesis",
     "repositoryText": "GitHub repository",
     "date": "15. Sep 2026",
-    "width": 1062,
-    "height": 592,
+    "width": 2124,
+    "height": 1184,
     "tags": ["Thesis", "Paper"],
     "selected": true,
     "featured": true,
