@@ -483,16 +483,6 @@ body > * {
   font-weight: 500;
 }
 
-/* Edge of the heading lines up with the cards: grid padding + card margin */
-.grid-heading {
-  font-size: clamp(22px, 14px + 1.2vw, 32px);
-  font-weight: 500;
-  margin-top: clamp(16px, 2.5vw, 40px);
-  margin-bottom: 0;
-  padding-left: calc(2 * clamp(16px, 2.5vw, 40px));
-  padding-right: calc(2 * clamp(16px, 2.5vw, 40px));
-}
-
 /* The featured project spans the grid; side by side once there is room */
 @media only screen and (min-width: 993px) {
   #projects .card.featured {

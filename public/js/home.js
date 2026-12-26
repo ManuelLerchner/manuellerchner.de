@@ -58,16 +58,13 @@ fetch("/data/projects.json")
     projects.sort((a, b) => projectTime(b.date) - projectTime(a.date));
 
     const featured = projects.filter((p) => p.featured);
-    const selected = projects.filter((p) => p.selected && !p.featured);
-    const earlier = projects.filter((p) => !p.selected && !p.featured);
+    const others = projects.filter((p) => !p.featured);
 
     render(
       "featured-project",
       featured.map((p) => projectCard(p, { colClass: "col s12", featured: true })).join("")
     );
-    render("projects-grid", selected.map((p) => projectCard(p)).join(""));
-    render("earlier-grid", earlier.map((p) => projectCard(p)).join(""));
-    document.getElementById("earlier-heading").hidden = earlier.length === 0;
+    render("projects-grid", others.map((p) => projectCard(p)).join(""));
   })
   .catch((err) => {
     console.error("Could not load projects:", err);
